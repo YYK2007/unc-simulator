@@ -1,0 +1,16 @@
+{
+  "name": "chapel-hill-campus-game",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "build": "node tools/build.mjs",
+    "test": "node test.mjs && node test-walkways.mjs && node test-dining.mjs && node test-players.mjs"
+  },
+  "dependencies": {
+    "ws": "8.22.1"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}

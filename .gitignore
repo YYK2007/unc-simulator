@@ -1,0 +1,14 @@
+# Only the game, public documentation and the map checksums belong on GitHub.
+/*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/campus-toolkit/
+!/research/
+/research/*
+!/research/MapInputs.sha256
+
+.DS_Store
+.env*
+*.zip
+*.log

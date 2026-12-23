@@ -1,0 +1,8 @@
+.snaps/
+__pycache__/
+node_modules/
+dist/
+.wrangler/
+data/*
+!data/unc.json
+!data/canopy.json

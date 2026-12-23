@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chapel Hill · About &amp; credits</title>
+<style>
+body{margin:0;background:#f9f8f3;color:#122947;font:16px/1.6 system-ui,sans-serif}
+main{max-width:670px;margin:auto;padding:5vh max(6vw,20px) 10vh}
+h1,h2{font:normal 2em/1.15 Georgia,serif;margin:1.5em 0 .35em;letter-spacing:-.025em}
+h1{font-size:clamp(44px,7vw,72px);margin:.6em 0 .2em}
+a{color:#145a87;text-underline-offset:3px}p{margin:.65em 0}
+nav{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-bottom:1px solid #a4bece;padding-bottom:14px;font-weight:650}
+</style>
+</head>
+<body>
+<main>
+<nav><a href="./">← Chapel Hill</a><a href="https://github.com/YYK2007/unc-simulator" target="_blank" rel="noopener noreferrer">Source on GitHub ↗</a></nav>
+<h1>About &amp; credits</h1>
+<p><strong>Chapel Hill is an independent student game.</strong> UNC–Chapel Hill and the businesses, organizations and data providers mentioned here have no affiliation with the game and do not sponsor or endorse it.</p>
+<p>Place names identify the setting. Trademarks belong to their respective owners. The game and its software licenses grant no rights to those marks.</p>
+<p>The buildings and interiors are interpretations that mix several years. Characters, events, menus, jokes and the registration screen are fictional. For real directions, hours and services, check with the venue.</p>
+<h2>Map and terrain</h2>
+<p>Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>. We adapted building outlines, streets, footpaths, outdoor details and place names. The game adds crossing stripes where some paths intersect streets. These are approximations for play. The adapted map database is available under the <a href="https://opendatacommons.org/licenses/odbl/1-0/">Open Database License 1.0</a>.</p>
+<p><a href="data/unc.json" download>Download the adapted map database (JSON)</a></p>
+<p>Ground elevation comes from the <a href="https://services.gis.nc.gov/secure/rest/services/Elevation/DEM03/ImageServer">NC OneMap 3.125-foot elevation model</a> and the <a href="https://www.usgs.gov/3d-elevation-program/">U.S. Geological Survey 3D Elevation Program</a>. We adjusted local gradients for gameplay.</p>
+<p>Surface estimates use aerial imagery from <a href="https://www.nconemap.gov/">NC OneMap (2019)</a>. North Carolina Department of Information Technology, Government Data Analytics Center, Center for Geographic Information and Analysis. Orthoimagery provided by NC CGIA and the NC 911 Board. <a href="https://www.nconemap.gov/pages/terms">Terms</a></p>
+<h2>Trees and materials</h2>
+<p>Meta and World Resources Institute (2026). <a href="https://registry.opendata.aws/dataforgood-fb-forestsv2/">High Resolution Canopy Height Maps, version 2</a>, accessed December 12, 2026. Source imagery for CHM © 2016 Vantor. We cropped the height estimates to Chapel Hill, smoothed them and sampled the high points to approximate individual crowns. This separate <a href="data/canopy.json" download>canopy dataset</a> is available under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
+<p>Brick, stone, asphalt, bark, paving, concrete and sky materials come from <a href="https://polyhaven.com/license">Poly Haven</a>. Grass and foliage come from <a href="https://docs.ambientcg.com/license/">ambientCG</a>. The source materials are CC0.</p>
+<p>The cover views and postcards are renders of the game world. The folded map is an original game icon. No university seal or official logo is used.</p>
+<h2>Software and multiplayer</h2>
+<p>The game code is available under the <a href="https://github.com/YYK2007/unc-simulator/blob/main/LICENSE">MIT License</a>. It builds on the <a href="LICENSE">campus toolkit</a> by Stanford Simulator contributors and uses <a href="lib/LICENSE">Three.js</a>. The data and materials have the separate terms described above.</p>
+<p>Your browser remembers your outfit, season, major and journal. Suf answers locally. The game never asks for GPS, a student account or a payment.</p>
+<p>In multiplayer, anyone with the code can join an open seat. The room server uses a random player ID and shares your character’s position, outfit and game actions with the room. During a hunt, distant players see a runner snapshot every 30 seconds. You can still see each other up close. Room state is temporary and clears when everyone leaves or disconnects.</p>
+<p>Cloudflare serves game files. Replit hosts the website and live rooms. Hosting providers may process network addresses and request logs. See <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare’s privacy policy</a> and <a href="https://replit.com/privacy-policy">Replit’s privacy policy</a>.</p>
+</main>
+</body>
+</html>
